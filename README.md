@@ -1,4 +1,4 @@
-Volatility Breakout Bot:
+# Volatility Breakout Algorithm:
 
 1. Strategy Concept
 
@@ -28,8 +28,9 @@ Python 3
 
 Required Libraries: You must install these first.
 
+```
 pip install alpaca-trade-api pandas pandas_ta
-
+```
 
 (Note: pandas_ta is a new library needed for this strategy).
 
@@ -37,16 +38,19 @@ Setup:
 
 Edit the Python File: Open the .py script and change the two variables at the top:
 
+```
 API_KEY = "YOUR_NEW_KEY"
 
 SECRET_KEY = "YOUR_NEW_SECRET"
+```
 
 Execution:
 
 Run the script from your terminal:
 
-python your_script_name.py
-
+```
+python squeeze_Model.py
+```
 
 (e.g., python breakout_bot.py)
 
